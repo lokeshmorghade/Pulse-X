@@ -1,0 +1,5 @@
+dist/
+build/
+*.csv
+*.spec
+__pycache__/
