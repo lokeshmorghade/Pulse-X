@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PULSE-X | Hardware Side-Channel Exfiltration Framework 🛰️
 
 **Pulse-X** is an advanced security research tool designed to exfiltrate data from air-gapped systems by modulating Electromagnetic Interference (EMI) via the DDR4/DDR5 memory bus. 
@@ -23,3 +24,7 @@ Full technical methodology and defensive countermeasures are available in the `/
 
 ---
 *Disclaimer: Developed for educational and authorized Red Team research only.*
+=======
+# Pulse-X
+Side-channel exfiltration framework using RAM-generated EMI.
+>>>>>>> 9ca64d06d43923e40d88e611cdd5ab1789d4c3c6
